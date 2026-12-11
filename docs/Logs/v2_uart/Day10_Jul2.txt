@@ -66,3 +66,11 @@ Most of the difficulty wasn't Verilog.
 It was thinking sequentially instead of combinationally.
 
 NEXT : CPU + UART Integration
+
+failed question : what architecture : von neumann or Harvard
+
+von neumann : has 1 bus for both data and address!
+Thus, parallel execution is not possible.
+Harvard, has seperate buses!
+
+Thus any single cycled CPU is VonNeumann
